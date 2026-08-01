@@ -1,0 +1,93 @@
+[
+  {
+    "id": 175410002,
+    "title": "Bus Ticket",
+    "amount": 80,
+    "category": "Travel",
+    "date": "2026-08-02"
+  },
+  {
+    "id": 175410003,
+    "title": "Movie Ticket",
+    "amount": 350,
+    "category": "Entertainment",
+    "date": "2026-08-03"
+  },
+  {
+    "id": 175410004,
+    "title": "Milk",
+    "amount": 60,
+    "category": "Food",
+    "date": "2026-08-03"
+  },
+  {
+    "id": 175410005,
+    "title": "Petrol",
+    "amount": 1200,
+    "category": "Transport",
+    "date": "2026-08-04"
+  },
+  {
+    "id": 175410006,
+    "title": "Coffee",
+    "amount": 180,
+    "category": "Food",
+    "date": "2026-08-04"
+  },
+  {
+    "id": 175410007,
+    "title": "Book",
+    "amount": 500,
+    "category": "Education",
+    "date": "2026-08-05"
+  },
+  {
+    "id": 175410008,
+    "title": "Uber",
+    "amount": 220,
+    "category": "Travel",
+    "date": "2026-08-05"
+  },
+  {
+    "id": 175410009,
+    "title": "Netflix",
+    "amount": 649,
+    "category": "Entertainment",
+    "date": "2026-08-06"
+  },
+  {
+    "id": 175410010,
+    "title": "Lunch",
+    "amount": 300,
+    "category": "Food",
+    "date": "2026-08-06"
+  },
+  {
+    "id": 1785621643355,
+    "title": "Notebook",
+    "amount": 200,
+    "category": "Education",
+    "date": "2026-08-02"
+  },
+  {
+    "id": 1785622646878,
+    "title": "Notebook",
+    "amount": 200,
+    "category": "Education",
+    "date": "2026-08-02"
+  },
+  {
+    "id": 1785622929156,
+    "title": "Notebook",
+    "amount": 200,
+    "category": "Education",
+    "date": "2026-08-02"
+  },
+  {
+    "id": 1785623047067,
+    "title": "Notebook",
+    "amount": 200,
+    "category": "Education",
+    "date": "2026-08-02"
+  }
+]
